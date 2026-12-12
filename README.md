@@ -437,6 +437,17 @@ web4  web5  sentientweb  lucibrowser  afolabi-resonance-scale
 
 ---
 
+## Position Layer
+
+The three constitutive theories above formalise a position stated elsewhere.
+[aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence) carries that position as seven papers, with an attribution record
+naming Ifá cosmology as the root, and the same papers are rendered as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence) and mirrored as the dataset
+[datasets/wpwakanda/philosophy-of-intelligence-papers](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers). The condition set that turns the position into a
+checkable claim is [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence), which states the D-1 to D-4 requirements and the
+SEC-1 to SEC-4 checks. The order on this page is the order of derivation: the position, then the conditions,
+then the physics stated here. Resonance Physics is a realisation of that position, not its source.
+
 ## Citation
 
 ```bibtex
